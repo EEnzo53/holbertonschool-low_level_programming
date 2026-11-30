@@ -1,60 +1,75 @@
 #include "3-calc.h"
 /**
- * op_add - returns the sum of a and b
- * @a: first integer
- * @b: second integer
+ *op_add - Add two integer
+ *@a: digit to calculate
+ *@b: digit to calculate
  *
- * Return: a + b
+ * Return: Sum of a + b
  */
 int op_add(int a, int b)
 {
-	return (a + b);
+	int sum;
+
+	sum = a + b;
+	return (sum);
 }
 
 /**
- * op_sub - returns the difference of a and b
- * @a: first integer
- * @b: second integer
+ *op_sub - substract two integer
+ *@a: digit to calculate
+ *@b: digit to calculate
  *
- * Return: a - b
+ * Return: result of a - b
  */
 int op_sub(int a, int b)
 {
-	return (a - b);
+	int sub;
+
+	sub = a - b;
+	return (sub);
 }
 
 /**
- * op_mul - returns the product of a and b
- * @a: first integer
- * @b: second integer
+ *op_mul - multiplicate two integer
+ *@a: digit to calculate
+ *@b: digit to calculate
  *
- * Return: a * b
+ * Return: result of a * b
  */
 int op_mul(int a, int b)
 {
-	return (a * b);
+	int mul;
+
+	mul = a * b;
+	return (mul);
 }
 
 /**
- * op_div - returns the division of a by b
- * @a: first integer
- * @b: second integer
+ *op_div - divide two integer
+ *@a: digit to calculate
+ *@b: digit to calculate
  *
- * Return: a / b
+ * Return: result of a / b
  */
 int op_div(int a, int b)
 {
-	return (a / b);
+	int res;
+
+	res = a / b;
+	return (res);
 }
 
 /**
- * op_mod - returns the remainder of the division of a by b
- * @a: first integer
- * @b: second integer
+ *op_mod - remainder of division of two integer
+ *@a: digit to calculate
+ *@b: digit to calculate
  *
- * Return: a % b
+ * Return: result of a % b
  */
 int op_mod(int a, int b)
 {
-	return (a % b);
+	int mod;
+
+	mod = a % b;
+	return (mod);
 }

@@ -8,19 +8,19 @@
  */
 void print_numbers(const char *separator, const unsigned int n, ...)
 {
-	va_list args;
-	unsigned int i;
+	va_list ap;
+	unsigned int bcl;
+	int jsp;
 
-	va_start(args, n);
-
-	for (i = 0; i < n; i++)
+	va_start(ap, n);
+	for (bcl = 0; bcl < n; bcl++)
 	{
-		printf("%d", va_arg(args, int));
-
-		if (i != n - 1 && separator != NULL)
-			printf("%s", separator);
+		if (bcl > 0 && separator != NULL)
+			printf("%c", *separator);
+		jsp = va_arg(ap, int);
+		printf("%d", jsp);
 	}
 
-	va_end(args);
+	va_end(ap);
 	printf("\n");
 }

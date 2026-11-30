@@ -1,17 +1,16 @@
 #include "main.h"
 /**
- * _abs - Compute the absolute value of an integer
- * @n: integer to compute the absolute value of
- *
+ * _abs- Compute the absolut value of an integer
  * Return: value
  */
-int _abs(int n)
+int _abs(int)
 {
-	int value = n;
 
-	if (value < 0)
+	int value;
+
+	if (value <= 0)
 	{
-		value = -value;
+		value = value * 1;
 	}
 	return (value);
 }

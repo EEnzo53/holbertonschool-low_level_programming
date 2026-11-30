@@ -9,18 +9,18 @@
 int sum_them_all(const unsigned int n, ...)
 {
 	va_list sum;
-	unsigned int i;
+	unsigned int i = 0;
 	int total = 0;
 
 	if (n == 0)
 		return (0);
 
 	va_start(sum, n);
-
-	for (i = 0; i < n; i++)
+	while (i < n)
+	{
 		total += va_arg(sum, int);
-
+		i++;
+	}
 	va_end(sum);
-
 	return (total);
 }

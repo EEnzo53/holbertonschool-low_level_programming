@@ -16,4 +16,3 @@ int print_last_digit(int last)
 	_putchar('0' + last);
 	return (last);
 }
-
