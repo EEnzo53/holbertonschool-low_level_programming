@@ -1,4 +1,5 @@
 #include "lists.h"
+#include <stdlib.h>
 /**
  * free_dlistint - Frees a doubly linked list.
  * @head: Pointer to the first node in the list.
